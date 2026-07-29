@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://balsan-club-note.best-samseong-hotplace.xyz/sitemap.xml
